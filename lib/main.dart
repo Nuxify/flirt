@@ -11,7 +11,7 @@ import 'package:material_ui/material_ui.dart';
 
 void main() async {
   /// Load env file
-  await dotenv.load();
+  await dotenv.load(fileName: 'config.env');
 
   runApp(const App());
 }
