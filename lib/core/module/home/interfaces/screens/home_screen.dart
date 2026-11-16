@@ -1,6 +1,6 @@
 import 'package:flirt/core/module/home/interfaces/widgets/quotes_card.dart';
 import 'package:flirt/gen/assets.gen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});

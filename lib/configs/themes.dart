@@ -1,5 +1,5 @@
 import 'package:flirt/gen/fonts.gen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 final ThemeData defaultTheme = _buildDefaultTheme();
 const Color kPink = Color(0xFFE21E6A);

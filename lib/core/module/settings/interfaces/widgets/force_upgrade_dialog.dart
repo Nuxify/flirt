@@ -1,9 +1,9 @@
 import 'package:flirt/core/module/settings/service/settings_cubit.dart';
 import 'package:flirt/gen/assets.gen.dart';
 import 'package:flirt/internal/utils.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class ForceUpgradeDialog extends StatefulWidget {
