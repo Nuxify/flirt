@@ -49,5 +49,8 @@ analyzer:
     strict-raw-types: true
   exclude:
     - lib/**/**/**.g.dart
+    - build/**
+    - android/**
+    - ios/**
   errors:
     parameter_assignments: error
