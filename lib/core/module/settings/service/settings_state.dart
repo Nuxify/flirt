@@ -1,20 +1,16 @@
 part of 'settings_cubit.dart';
 
-class SettingsState {}
+class SettingsState() {}
 
-class ForceUpgradeInitial extends SettingsState {}
+class ForceUpgradeInitial() extends SettingsState {}
 
-class FetchLatestVersionLoading extends SettingsState {}
+class FetchLatestVersionLoading() extends SettingsState {}
 
-class FetchLatestVersionSuccess extends SettingsState {
-  FetchLatestVersionSuccess({required this.remoteConfig});
-
+class FetchLatestVersionSuccess({required this.remoteConfig}) extends SettingsState {
   final RemoteConfigDTO remoteConfig;
 }
 
-class FetchLatestVersionFailed extends SettingsState {
-  FetchLatestVersionFailed({required this.message, this.errorCode});
-
+class FetchLatestVersionFailed({required this.message, this.errorCode}) extends SettingsState {
   final String? errorCode;
   final String message;
 }

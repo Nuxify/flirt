@@ -34,34 +34,33 @@ APIErrorResponse translateError(Object error) {
 }
 
 @JsonSerializable()
-class APIErrorResponse {
-  APIErrorResponse({required this.message, this.errorCode});
-  factory APIErrorResponse.timeoutErrorResponse() => APIErrorResponse(
+class APIErrorResponse({required this.message, this.errorCode}) {
+  factory timeoutErrorResponse() => APIErrorResponse(
     message: APIErrorStatus.timeoutError.errorMessage,
     errorCode: APIErrorStatus.timeoutError.errorTemplate,
   );
 
-  factory APIErrorResponse.socketErrorResponse() => APIErrorResponse(
+  factory socketErrorResponse() => APIErrorResponse(
     message: APIErrorStatus.socketExceptionError.errorMessage,
     errorCode: APIErrorStatus.socketExceptionError.errorTemplate,
   );
 
-  factory APIErrorResponse.typeCastingErrorResponse() => APIErrorResponse(
+  factory typeCastingErrorResponse() => APIErrorResponse(
     message: APIErrorStatus.typeCastingError.errorMessage,
     errorCode: APIErrorStatus.typeCastingError.errorTemplate,
   );
 
-  factory APIErrorResponse.unauthorizedErrorResponse() => APIErrorResponse(
+  factory unauthorizedErrorResponse() => APIErrorResponse(
     message: APIErrorStatus.unauthorized.errorMessage,
     errorCode: APIErrorStatus.unauthorized.errorTemplate,
   );
 
-  factory APIErrorResponse.serverErrorResponse() => APIErrorResponse(
+  factory serverErrorResponse() => APIErrorResponse(
     message: APIErrorStatus.serverError.errorMessage,
     errorCode: APIErrorStatus.serverError.errorTemplate,
   );
 
-  factory APIErrorResponse.fromJson(Map<String, dynamic> json) =>
+  factory fromJson(Map<String, dynamic> json) =>
       _$APIErrorResponseFromJson(json);
   Map<String, dynamic> toJson() => _$APIErrorResponseToJson(this);
 

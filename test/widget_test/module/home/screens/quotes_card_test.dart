@@ -3,12 +3,12 @@ import 'package:flirt/core/module/home/application/service/cubit/home_cubit.dart
 import 'package:flirt/core/module/home/application/service/cubit/home_dto.dart';
 import 'package:flirt/core/module/home/interfaces/widgets/quotes_card.dart';
 import 'package:flirt/test/main_test.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
 
-class MockHomeCubit extends MockCubit<HomeState> implements HomeCubit {}
+class MockHomeCubit() extends MockCubit<HomeState> implements HomeCubit {}
 
 void main() {
   late MockHomeCubit mockHomeCubit;

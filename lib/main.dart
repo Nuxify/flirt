@@ -5,9 +5,9 @@ import 'package:flirt/core/module/home/application/service/cubit/home_cubit.dart
 import 'package:flirt/core/module/home/interfaces/screens/home_screen.dart';
 import 'package:flirt/core/module/settings/interfaces/widgets/force_upgrade_dialog.dart';
 import 'package:flirt/core/module/settings/service/settings_cubit.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() async {
   /// Load env file
@@ -16,9 +16,7 @@ void main() async {
   runApp(const App());
 }
 
-class App extends StatelessWidget {
-  const App({super.key});
-
+class const App({super.key}) extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MultiBlocProvider(
@@ -33,7 +31,7 @@ class App extends StatelessWidget {
         ),
       ],
       child: MaterialApp(
-        home: _HomePageState(),
+        home: const _HomePageState(),
         theme: defaultTheme,
         supportedLocales: const <Locale>[Locale('en')],
         debugShowCheckedModeBanner: false,
@@ -42,7 +40,7 @@ class App extends StatelessWidget {
   }
 }
 
-class _HomePageState extends StatelessWidget {
+class const _HomePageState() extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ForceUpgradeDialog(onValidate: () {}, child: const HomeScreen());

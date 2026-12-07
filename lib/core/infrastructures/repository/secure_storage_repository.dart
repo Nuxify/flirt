@@ -1,7 +1,7 @@
 import 'package:flirt/core/domain/repository/secure_storage_repository.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
-class SecureStorageRepository implements ISecureStorageRepository {
+class SecureStorageRepository() implements ISecureStorageRepository {
   final FlutterSecureStorage _storage = const FlutterSecureStorage();
 
   @override

@@ -5,14 +5,12 @@ part 'api_response.g.dart';
 @JsonSerializable(
   genericArgumentFactories: true,
 )
-class APIResponse<T> {
-  APIResponse({
+class APIResponse<T>({
     required this.success,
     required this.message,
     required this.data,
-  });
-
-  factory APIResponse.fromJson(
+  }) {
+  factory fromJson(
     Map<String, dynamic> json,
     T Function(Object? json) fromJsonT,
   ) =>
@@ -37,14 +35,12 @@ class APIResponse<T> {
 @JsonSerializable(
   genericArgumentFactories: true,
 )
-class APIListResponse<T> {
-  APIListResponse({
+class APIListResponse<T>({
     required this.success,
     required this.message,
     required this.data,
-  });
-
-  factory APIListResponse.fromJson(
+  }) {
+  factory fromJson(
     Map<String, dynamic> json,
     T Function(Object? json) fromJsonT,
   ) =>

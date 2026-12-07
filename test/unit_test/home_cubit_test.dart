@@ -9,7 +9,7 @@ import 'package:flirt/core/module/home/application/service/cubit/home_cubit.dart
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 
-class MockQuoteRepository extends Mock implements QuoteRepository {}
+class MockQuoteRepository() extends Mock implements QuoteRepository {}
 
 void main() {
   late MockQuoteRepository mockQuoteRepository;

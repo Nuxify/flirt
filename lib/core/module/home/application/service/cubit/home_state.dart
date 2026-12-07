@@ -1,30 +1,22 @@
 part of 'home_cubit.dart';
 
-class HomeState {
-  HomeState({
+class HomeState({
     required this.data,
-  });
-
+  }) {
   final QuoteStateDTO data;
 }
 
-class FetchQuoteLoading extends HomeState {
-  FetchQuoteLoading({required super.data});
-}
+class FetchQuoteLoading({required super.data}) extends HomeState;
 
-class FetchQuoteSuccess extends HomeState {
-  FetchQuoteSuccess(this.quoteResponse, {required super.data});
-
+class FetchQuoteSuccess(this.quoteResponse, {required super.data}) extends HomeState {
   final QuoteResponseDTO quoteResponse;
 }
 
-class FetchQuoteFailed extends HomeState {
-  FetchQuoteFailed({
+class FetchQuoteFailed({
     required this.errorCode,
     required this.message,
     required super.data,
-  });
-
+  }) extends HomeState {
   final String errorCode;
   final String message;
 }

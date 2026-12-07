@@ -11,7 +11,7 @@ import 'package:flirt/internal/api.dart';
 import 'package:flirt/internal/env.dart';
 import 'package:http/http.dart' as http;
 
-class QuoteRepository implements IQuoteRepository {
+class QuoteRepository() implements IQuoteRepository {
   final ISecureStorageRepository _storage = SecureStorageRepository();
 
   final String _repositoryURL = '/api/v1/flirt/quote/random';
