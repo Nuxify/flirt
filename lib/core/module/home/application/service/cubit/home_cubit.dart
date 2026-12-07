@@ -8,8 +8,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 part 'home_state.dart';
 
-class HomeCubit extends Cubit<HomeState> {
-  HomeCubit({required this.quoteRepository})
+class HomeCubit({required this.quoteRepository}) extends Cubit<HomeState> {
+  this
     : super(
         HomeState(
           data: QuoteStateDTO(

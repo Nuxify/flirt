@@ -8,7 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
 
-class MockQuoteCubit extends MockCubit<HomeState> implements HomeCubit {}
+class MockQuoteCubit() extends MockCubit<HomeState> implements HomeCubit {}
 
 void main() {
   late MockQuoteCubit mockQuoteCubit;

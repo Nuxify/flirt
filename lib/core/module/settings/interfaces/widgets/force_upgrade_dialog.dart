@@ -6,12 +6,11 @@ import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-class ForceUpgradeDialog extends StatefulWidget {
-  const ForceUpgradeDialog({
+class const ForceUpgradeDialog({
     required this.child,
     required this.onValidate,
     super.key,
-  });
+  }) extends StatefulWidget {
   final Widget child;
   final VoidCallback onValidate;
 
@@ -19,7 +18,7 @@ class ForceUpgradeDialog extends StatefulWidget {
   State<ForceUpgradeDialog> createState() => _ForceUpgradeDialogState();
 }
 
-class _ForceUpgradeDialogState extends State<ForceUpgradeDialog> {
+class _ForceUpgradeDialogState() extends State<ForceUpgradeDialog> {
   void showUpdateRequiredDialog({
     required String currentVersion,
     required String latestVersion,

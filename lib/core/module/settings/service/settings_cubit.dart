@@ -11,8 +11,8 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 part 'settings_state.dart';
 
-class SettingsCubit extends Cubit<SettingsState> {
-  SettingsCubit({required this.settingsRepository})
+class SettingsCubit({required this.settingsRepository}) extends Cubit<SettingsState> {
+  this
     : super(ForceUpgradeInitial());
   final ISettingsRepository settingsRepository;
 

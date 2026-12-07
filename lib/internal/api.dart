@@ -1,4 +1,4 @@
-enum APIErrorStatus {
+enum APIErrorStatus() {
   unauthorized,
   serverError,
   typeCastingError,

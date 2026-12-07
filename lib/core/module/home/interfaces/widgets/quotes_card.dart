@@ -4,14 +4,12 @@ import 'package:flirt/core/module/home/application/service/cubit/home_cubit.dart
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
-class QuotesCard extends StatefulWidget {
-  const QuotesCard({super.key});
-
+class const QuotesCard({super.key}) extends StatefulWidget {
   @override
   State<QuotesCard> createState() => _QuotesCardState();
 }
 
-class _QuotesCardState extends State<QuotesCard> {
+class _QuotesCardState() extends State<QuotesCard> {
   double textOpacity = 1.0;
   Timer? _quoteTimer;
 

@@ -13,6 +13,8 @@ dependencies:
   flutter_dotenv: ^6.0.2
   flutter_native_splash: ^2.4.8
   flutter_secure_storage: ^10.3.4
+  flutter_test:
+    sdk: flutter
   http: ^1.6.0
   intl: ^0.20.3
   json_annotation: ^4.12.0
@@ -37,8 +39,6 @@ dev_dependencies:
   flutter_gen_runner: ^5.15.0
   flutter_launcher_icons: ^0.14.4
   flutter_lints: ^6.0.0
-  flutter_test:
-    sdk: flutter
   json_serializable: ^6.15.2
   lint: 2.8.0
   mocktail: ^1.0.5

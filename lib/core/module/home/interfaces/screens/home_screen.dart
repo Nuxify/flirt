@@ -2,9 +2,7 @@ import 'package:flirt/core/module/home/interfaces/widgets/quotes_card.dart';
 import 'package:flirt/gen/assets.gen.dart';
 import 'package:material_ui/material_ui.dart';
 
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
-
+class const HomeScreen({super.key}) extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final double width = MediaQuery.of(context).size.width;

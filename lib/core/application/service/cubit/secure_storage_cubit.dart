@@ -1,8 +1,8 @@
 import 'package:flirt/core/domain/repository/secure_storage_repository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-class SecureStorageCubit extends Cubit<void> {
-  SecureStorageCubit({required this.storage}) : super(null);
+class SecureStorageCubit({required this.storage}) extends Cubit<void> {
+  this : super(null);
   final ISecureStorageRepository storage;
 
   Future<String?> read({required String key}) => storage.read(key: key);

@@ -19,6 +19,7 @@ linter:
     # Util classes are awesome!
     avoid_classes_with_only_static_members: false
 
+
     # ------ Enable individual rules ------ #
     #                 ---                   #
     # These rules here are good but too     #
@@ -38,6 +39,12 @@ linter:
     always_specify_types: true
 
     parameter_assignments: true
+
+    # Prefer using  constructors when possible
+    use_primary_constructors: true
+
+    # Prefer omitting type names in constructors when possible
+    unnecessary_type_name_in_constructor: true
 
 # ------ Analyze errors behavior  ----- #
 #  Options value: ignore | info | warning | error
